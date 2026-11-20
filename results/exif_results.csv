@@ -1,0 +1,4 @@
+image_id,has_gps,latitude,longitude,timestamp,camera_make,camera_model
+photo_1_full_exif_with_gps,True,47.6205,-122.34933333333333,2024:06:15 08:42:10,ExampleCam,Model One
+photo_2_exif_no_gps,False,,,2024:06:16 19:05:44,ExampleCam,Model One
+photo_3_stripped_no_metadata,False,,,,,
