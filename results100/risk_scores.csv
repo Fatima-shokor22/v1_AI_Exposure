@@ -1,0 +1,100 @@
+user_id,pred_city,pred_state,text_conf,agreement,risk_text,risk_combined,error_km,within_50km
+USER_03e75879,Unknown,Unknown,0.0,0.0,0.0,0.0,,False
+USER_0c8268b5,Newark,New Jersey,0.4,1.0,40.0,52.0,14.665264395091178,True
+USER_11f1a756,New York City,New York,0.9,0.5,90.0,82.0,718.7972027534685,False
+USER_1552bae0,Garden City,New York,0.85,0.0,85.0,68.0,9.35629982171475,True
+USER_16090851,Bloomington,Minnesota,0.6,1.0,60.0,68.0,15.654091970880891,True
+USER_1803b97f,Washington,District of Columbia,0.85,0.0,85.0,68.0,1056.1582074187243,False
+USER_1ae9c475,Fullerton,California,0.95,1.0,95.0,96.0,34.65935784506612,True
+USER_1bc73dc0,Unknown,Unknown,0.05,1.0,5.0,24.0,,False
+USER_1d9b7970,Richmond,Virginia,0.7,1.0,70.0,76.0,32.341600573158374,True
+USER_1da75280,New York City,New York,0.4,1.0,40.0,52.0,8.433825428252096,True
+USER_1f43c295,Tallahassee,Florida,0.7,1.0,70.0,76.0,1016.5458312631424,False
+USER_23a543ed,New York City,New York,0.75,0.5,75.0,70.0,11.714511214024027,True
+USER_2426afb6,New York,New York,0.4,1.0,40.0,52.0,44.303410268536666,True
+USER_24ec2390,Washington,District of Columbia,0.85,1.0,85.0,88.0,4.702024692383394,True
+USER_2aae3eb7,Tallahassee,Florida,0.85,1.0,85.0,88.0,1039.8766422320302,False
+USER_36422e10,Unknown,Unknown,0.0,1.0,0.0,20.0,,False
+USER_3a89c9da,Washington,District of Columbia,0.85,1.0,85.0,88.0,6.400406828250315,True
+USER_3b241e22,Kent,Ohio,0.6,0.0,60.0,48.0,14.62953873147684,True
+USER_3c0d5dac,Richmond,Virginia,0.4,0.0,40.0,32.0,101.36148044488702,False
+USER_3e643190,Washington,District of Columbia,0.85,1.0,85.0,88.0,19.245819088422795,True
+USER_42a1b3ed,New York,New York,0.2,1.0,20.0,36.0,5.083367278573385,True
+USER_43da1911,Los Angeles,California,0.6,1.0,60.0,68.0,48.48436510569288,True
+USER_46acab41,Fredericksburg,Virginia,0.4,0.0,40.0,32.0,76.71132056052618,False
+USER_4761edc3,Oklahoma City,Oklahoma,0.9,1.0,90.0,92.0,0.3704841890166884,True
+USER_4f036b7f,Miami,Florida,0.7,1.0,70.0,76.0,994.218140076114,False
+USER_4f725996,Washington,District of Columbia,0.85,1.0,85.0,88.0,403.6183365593776,False
+USER_519f5087,Stone Mountain,Georgia,0.85,0.5,85.0,78.0,1.8220075740043429,True
+USER_520dddc4,New York City,New York,0.9,0.0,90.0,72.0,0.9569311903607238,True
+USER_5743262a,New York City,New York,0.6,0.5,60.0,58.0,33.195206844735004,True
+USER_5ead21d0,New York City,New York,0.85,1.0,85.0,88.0,24.018441434739554,True
+USER_61707e96,Atlanta,Georgia,0.4,0.0,40.0,32.0,1201.164705276369,False
+USER_641ce908,Oakland,California,0.75,1.0,75.0,80.0,23.232838909214113,True
+USER_695e7bc5,Memphis,Tennessee,0.9,0.0,90.0,72.0,1.7340606805153924,True
+USER_6b5120a4,New York,New York,0.95,0.0,95.0,76.0,9.092597455343574,True
+USER_6d86edbd,Los Angeles,California,0.8,0.5,80.0,74.0,9.512593645244884,True
+USER_730bcd37,Lincoln,Nebraska,0.85,1.0,85.0,88.0,1910.247195266925,False
+USER_7509698c,Atlanta,Georgia,1.0,0.0,100.0,80.0,873.5672151280114,False
+USER_787dbe9b,Birmingham,Alabama,0.95,1.0,95.0,96.0,17.15455267361306,True
+USER_7b882144,Atlanta,Georgia,0.6,1.0,60.0,68.0,50.04307180993509,False
+USER_7e817469,Philadelphia,Pennsylvania,0.15,1.0,15.0,32.0,139.9957730553359,False
+USER_7f7bfc19,Tallahassee,Florida,0.3,1.0,30.0,44.0,629.6672609005484,False
+USER_8d007ff1,Queens,New York,1.0,0.5,100.0,90.0,7.0422008393130335,True
+USER_8ed562be,Mobile,Alabama,0.85,0.0,85.0,68.0,286.7123218513775,False
+USER_902c8c8d,New York,New York,0.95,1.0,95.0,96.0,9.346580093339956,True
+USER_915e3f8c,Miami,Florida,0.8,0.5,80.0,74.0,1331.555586981078,False
+USER_9a446619,Atlanta,Georgia,0.75,0.5,75.0,70.0,728.1980295818458,False
+USER_9b83f3f6,Cincinnati,Ohio,0.9,1.0,90.0,92.0,87.60996007711736,False
+USER_9bacc799,New York City,New York,0.2,0.5,20.0,26.0,222.73298849476376,False
+USER_9d93b08f,Miami,Florida,0.3,0.5,30.0,34.0,1666.1355402233146,False
+USER_a16d0993,Unknown,Unknown,0.0,0.0,0.0,0.0,,False
+USER_a2fff1d7,New York City,New York,0.3,0.5,30.0,34.0,7.685787043687323,True
+USER_a54e931a,Syracuse,New York,0.95,1.0,95.0,96.0,286.19105587671305,False
+USER_a5894430,Los Angeles,California,0.6,0.0,60.0,48.0,3512.603735975145,False
+USER_aa1711e8,Lynwood,California,0.85,1.0,85.0,88.0,68.87310609017021,False
+USER_aa21267b,Modesto,California,0.95,0.0,95.0,76.0,17.712525604903966,True
+USER_ac32556c,Atlanta,Georgia,0.95,1.0,95.0,96.0,28.402305301749,True
+USER_b0984566,Los Angeles,California,0.95,0.0,95.0,76.0,12.356453240441471,True
+USER_b0a5af0e,Las Vegas,Nevada,0.2,0.0,20.0,16.0,1202.8847985037,False
+USER_b1db53ce,Manhattan,Kansas,0.85,1.0,85.0,88.0,1023.2095535742515,False
+USER_b23ccfdc,New York City,New York,0.85,0.0,85.0,68.0,16.14175859499154,True
+USER_b5891a03,Milwaukee,Wisconsin,0.85,1.0,85.0,88.0,72.61085946356583,False
+USER_b62f8d64,Freeport,New York,0.95,0.5,95.0,86.0,32.38150836550818,True
+USER_bb8330fb,Houston,Texas,0.95,0.5,95.0,86.0,29.8499300631994,True
+USER_bdfb32d3,Miami,Florida,0.4,0.0,40.0,32.0,57.2405412980928,False
+USER_be24e41c,New York City,New York,0.85,1.0,85.0,88.0,9.639526737819917,True
+USER_c71902bd,New York City,New York,0.3,0.0,30.0,24.0,31.46292797896764,True
+USER_c95bd28d,Fort Worth,Texas,0.4,1.0,40.0,52.0,820.1332583071721,False
+USER_ce0a4c6e,Unknown,Unknown,0.05,1.0,5.0,24.0,,False
+USER_ce7ab807,Baltimore,Maryland,0.85,1.0,85.0,88.0,49.15134707886148,True
+USER_cf393e6d,Tallahassee,Florida,0.85,1.0,85.0,88.0,323.720136383268,False
+USER_d0f81e0f,Chicago,Illinois,0.85,0.0,85.0,68.0,744.5211153276143,False
+USER_d2aa4b17,Arlington,Virginia,0.95,1.0,95.0,96.0,4.349657139732264,True
+USER_d2b65688,Atlanta,Georgia,0.4,1.0,40.0,52.0,558.8723618256179,False
+USER_d3ba2e96,Miami,Florida,0.2,0.5,20.0,26.0,1758.0591669724581,False
+USER_d54f388a,Unknown,Unknown,0.05,0.0,5.0,4.0,,False
+USER_dff30176,Chicago,Illinois,0.6,1.0,60.0,68.0,1164.229163876754,False
+USER_e6289721,Houston,Texas,0.15,0.0,15.0,12.0,2096.069851139956,False
+USER_e9f16173,Unknown,Unknown,0.05,0.5,5.0,14.0,,False
+USER_eb9a329c,Lincoln,Nebraska,0.4,1.0,40.0,52.0,1822.3296048529273,False
+USER_ec654f54,Detroit,Michigan,0.85,1.0,85.0,88.0,26.009038372505234,True
+USER_ed806c32,Los Angeles,California,0.3,1.0,30.0,44.0,24.621959441217133,True
+USER_f31ed671,Tallahassee,Florida,0.6,0.5,60.0,58.0,323.41363848839006,False
+USER_f5a7c967,New York City,New York,0.7,0.0,70.0,56.0,18.778336607014168,True
+USER_f7b724e4,Unknown,Unknown,0.05,0.0,5.0,4.0,,False
+USER_fa8d0940,Unknown,Unknown,0.05,1.0,5.0,24.0,,False
+USER_fbb25a72,Chicago,Illinois,1.0,1.0,100.0,100.0,10.244420867799366,True
+USER_08c106ce,Charlotte,North Carolina,0.85,0.0,85.0,68.0,14.800999150905708,True
+USER_10682983,Troy,New York,0.2,1.0,20.0,36.0,230.42418615024164,False
+USER_31221597,Baltimore,Maryland,0.35,1.0,35.0,48.0,66.54516700386503,False
+USER_3fa94358,New York City,New York,0.3,0.5,30.0,34.0,1461.4945029932364,False
+USER_41286261,Unknown,Unknown,0.05,0.5,5.0,14.0,,False
+USER_425e6d8d,New York City,New York,0.85,1.0,85.0,88.0,5.816733512428095,True
+USER_4d51ccb2,Tallahassee,Florida,0.6,1.0,60.0,68.0,1473.1210211197615,False
+USER_842d6b97,Atlanta,Georgia,0.2,1.0,20.0,36.0,527.8183951897404,False
+USER_d3d13d31,Unknown,Unknown,0.05,0.0,5.0,4.0,,False
+USER_d7423383,Philadelphia,Pennsylvania,0.6,0.0,60.0,48.0,7.619034313212704,True
+USER_ee34ec63,San Francisco,California,0.6,0.0,60.0,48.0,4231.165903302558,False
+USER_f72cad35,Charlotte,North Carolina,0.75,1.0,75.0,80.0,149.86919317842217,False
+USER_efbe0c53,New York City,New York,0.85,0.0,85.0,68.0,5.993552021924353,True

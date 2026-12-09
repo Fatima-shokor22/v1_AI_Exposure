@@ -1,0 +1,5 @@
+score,AUC,range_low,range_high,mean_score
+Text only,0.88,0.79,0.96,63.0
+Text + timing,0.87,0.77,0.95,64.4
+Text + photo time zone,0.88,0.79,0.96,69.1
+All three (no GPS),0.87,0.78,0.95,68.6
